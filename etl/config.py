@@ -1,3 +1,4 @@
+import os
 from dataclasses import dataclass
 
 @dataclass(frozen=True)
@@ -7,7 +8,8 @@ class Settings:
     per_page: int = 10
     page: int = 1
     order: str = "market_cap_desc"
-    out_base: str = "data_lake/crypto_prices"  # partitioned by date
+    # if OUT_BASE env is set, we'll write there (e.g., s3://bucket/crypto_prices)
+    out_base: str = os.getenv("OUT_BASE", "data_lake/crypto_prices")
     timeout_sec: int = 15
 
 SETTINGS = Settings()

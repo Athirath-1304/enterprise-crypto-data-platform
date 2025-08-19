@@ -1,0 +1,116 @@
+# Pre-commit configuration for code quality
+# Install with: pip install pre-commit && pre-commit install
+
+repos:
+  # Black - Code formatting
+  - repo: https://github.com/psf/black
+    rev: 23.12.1
+    hooks:
+      - id: black
+        language_version: python3
+        args: [--line-length=88, --target-version=py311]
+        types: [python]
+        exclude: |
+          (?x)^(
+              \.venv/|
+              \.git/|
+              __pycache__/|
+              \.pytest_cache/|
+              \.mypy_cache/|
+              build/|
+              dist/
+          )$
+
+  # isort - Import sorting
+  - repo: https://github.com/pycqa/isort
+    rev: 5.13.2
+    hooks:
+      - id: isort
+        args: [--profile=black, --line-length=88]
+        types: [python]
+        exclude: |
+          (?x)^(
+              \.venv/|
+              \.git/|
+              __pycache__/|
+              \.pytest_cache/|
+              \.mypy_cache/|
+              build/|
+              dist/
+          )$
+
+  # Flake8 - Linting
+  - repo: https://github.com/pycqa/flake8
+    rev: 7.0.0
+    hooks:
+      - id: flake8
+        args: [
+          --max-line-length=88,
+          --extend-ignore=E203,W503,
+          --exclude=.venv,.git,__pycache__,.pytest_cache,.mypy_cache,build,dist
+        ]
+        types: [python]
+
+  # Trailing whitespace and end-of-file fixer
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v4.5.0
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+      - id: check-yaml
+      - id: check-added-large-files
+      - id: check-merge-conflict
+      - id: debug-statements
+      - id: check-case-conflict
+      - id: check-docstring-first
+      - id: check-json
+      - id: check-merge-conflict
+      - id: check-toml
+      - id: check-yaml
+      - id: detect-private-key
+      - id: end-of-file-fixer
+      - id: mixed-line-ending
+      - id: trailing-whitespace
+
+  # Bandit - Security linting
+  - repo: https://github.com/PyCQA/bandit
+    rev: 1.7.5
+    hooks:
+      - id: bandit
+        args: [-r, ., -f, json, -o, bandit-report.json]
+        exclude: |
+          (?x)^(
+              \.venv/|
+              \.git/|
+              __pycache__/|
+              \.pytest_cache/|
+              \.mypy_cache/|
+              build/|
+              dist/|
+              tests/
+          )$
+
+  # MyPy - Type checking (optional, can be slow)
+  - repo: https://github.com/pre-commit/mirrors-mypy
+    rev: v1.8.0
+    hooks:
+      - id: mypy
+        additional_dependencies: [types-requests, types-PyYAML]
+        args: [--ignore-missing-imports, --no-strict-optional]
+        exclude: |
+          (?x)^(
+              \.venv/|
+              \.git/|
+              __pycache__/|
+              \.pytest_cache/|
+              \.mypy_cache/|
+              build/|
+              dist/
+          )$
+
+# Global settings
+default_language_version:
+  python: python3.11
+
+# Hook execution order
+fail_fast: false

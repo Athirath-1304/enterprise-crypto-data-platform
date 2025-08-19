@@ -1,0 +1,47 @@
+version: '3'
+x-airflow-common:
+  &airflow-common
+  image: local-airflow:latest
+  build:
+    context: ./docker/airflow
+  environment:
+    &airflow-common-env
+    AIRFLOW__CORE__EXECUTOR: SequentialExecutor
+    AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: 'false'
+    AIRFLOW__CORE__LOAD_EXAMPLES: 'false'
+    AIRFLOW__CORE__FERNET_KEY: 'FCNeZvVlrEjdHPuQnd188kirj4JgQlW3l6HjbIHJ95w='
+    AIRFLOW__WEBSERVER__SECRET_KEY: 'VuSPcGBPO1UaGhgT8AX92GiRpPHvRUfK38kqfsGO6Ug='
+    AIRFLOW__CORE__DAGS_FOLDER: /opt/airflow/dags
+    # AWS S3 Configuration
+    OUT_BASE: "s3://gde-crypto-lake-athirathb13/crypto_prices"
+    AWS_REGION: "us-east-2"
+    AWS_ACCESS_KEY_ID: ${AWS_ACCESS_KEY_ID}
+    AWS_SECRET_ACCESS_KEY: ${AWS_SECRET_ACCESS_KEY}
+    AWS_SESSION_TOKEN: ${AWS_SESSION_TOKEN}
+  volumes:
+    - ./dags:/opt/airflow/dags
+    - ./etl:/opt/airflow/etl
+    - ./logs:/opt/airflow/logs
+    - ./data_lake:/opt/airflow/data_lake
+    - airflow_db:/opt/airflow
+    # Mount AWS credentials for SDK-style auth
+    - ${HOME}/.aws:/home/airflow/.aws:ro
+  restart: always
+
+services:
+  airflow-init:
+    <<: *airflow-common
+    command: ["airflow", "db", "init"]
+
+  airflow-webserver:
+    <<: *airflow-common
+    command: ["airflow", "webserver"]
+    ports:
+      - "8080:8080"
+
+  airflow-scheduler:
+    <<: *airflow-common
+    command: ["airflow", "scheduler"]
+
+volumes:
+  airflow_db:

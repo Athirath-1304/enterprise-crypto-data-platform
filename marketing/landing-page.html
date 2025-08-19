@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoData Pro - Enterprise Crypto Data Pipeline</title>
+    <meta name="description" content="Professional crypto data pipeline with real-time streaming, ML predictions, and enterprise-grade reliability. Get started with our free tier today.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Custom Styles -->
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .feature-icon {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <h1 class="text-2xl font-bold text-gray-900">
+                            <i class="fas fa-chart-line text-blue-600 mr-2"></i>
+                            CryptoData Pro
+                        </h1>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="#features" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium">Features</a>
+                    <a href="#pricing" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium">Pricing</a>
+                    <a href="#docs" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium">Docs</a>
+                    <a href="/login" class="text-gray-700 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium">Login</a>
+                    <a href="/register" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-md text-sm font-medium">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white pt-20 pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h1 class="text-5xl md:text-6xl font-bold mb-6">
+                    Enterprise Crypto Data Pipeline
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 text-blue-100">
+                    Real-time cryptocurrency data with ML predictions, streaming analytics, and enterprise-grade reliability
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="/register" class="bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition duration-300">
+                        Start Free Trial
+                    </a>
+                    <a href="#demo" class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition duration-300">
+                        Watch Demo
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-12 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-3xl font-bold text-blue-600 mb-2">99.9%</div>
+                    <div class="text-gray-600">Uptime SLA</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-blue-600 mb-2">10M+</div>
+                    <div class="text-gray-600">API Calls/Day</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-blue-600 mb-2">500+</div>
+                    <div class="text-gray-600">Enterprise Clients</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-blue-600 mb-2">&lt;50ms</div>
+                    <div class="text-gray-600">Average Latency</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Why Choose CryptoData Pro?</h2>
+                <p class="text-xl text-gray-600">Built for enterprise data teams who need reliable, scalable crypto data</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Real-time Streaming -->
+                <div class="bg-white p-6 rounded-lg shadow-md card-hover">
+                    <div class="feature-icon text-4xl mb-4">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Real-time Streaming</h3>
+                    <p class="text-gray-600">Get live crypto price updates with sub-second latency using Kafka streaming</p>
+                </div>
+
+                <!-- ML Predictions -->
+                <div class="bg-white p-6 rounded-lg shadow-md card-hover">
+                    <div class="feature-icon text-4xl mb-4">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">ML Predictions</h3>
+                    <p class="text-gray-600">Advanced LSTM and Prophet models for accurate price forecasting</p>
+                </div>
+
+                <!-- Data Quality -->
+                <div class="bg-white p-6 rounded-lg shadow-md card-hover">
+                    <div class="feature-icon text-4xl mb-4">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Data Quality</h3>
+                    <p class="text-gray-600">Great Expectations integration ensures data accuracy and reliability</p>
+                </div>
+
+                <!-- Enterprise Security -->
+                <div class="bg-white p-6 rounded-lg shadow-md card-hover">
+                    <div class="feature-icon text-4xl mb-4">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Enterprise Security</h3>
+                    <p class="text-gray-600">SOC2 compliant with end-to-end encryption and role-based access</p>
+                </div>
+
+                <!-- Scalable Infrastructure -->
+                <div class="bg-white p-6 rounded-lg shadow-md card-hover">
+                    <div class="feature-icon text-4xl mb-4">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Scalable Infrastructure</h3>
+                    <p class="text-gray-600">AWS-native architecture with auto-scaling and global CDN</p>
+                </div>
+
+                <!-- 24/7 Support -->
+                <div class="bg-white p-6 rounded-lg shadow-md card-hover">
+                    <div class="feature-icon text-4xl mb-4">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">24/7 Support</h3>
+                    <p class="text-gray-600">Dedicated support team with SLA guarantees and priority response</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Architecture Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Enterprise Architecture</h2>
+                <p class="text-xl text-gray-600">Built for scale, reliability, and performance</p>
+            </div>
+            
+            <div class="bg-gray-50 p-8 rounded-lg">
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    <div class="text-center">
+                        <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-download text-blue-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Data Ingestion</h3>
+                        <p class="text-gray-600">Multi-source data collection with real-time validation and deduplication</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-cogs text-green-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Processing</h3>
+                        <p class="text-gray-600">Apache Airflow orchestration with ML pipeline integration</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="bg-purple-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-chart-bar text-purple-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold mb-2">Analytics</h3>
+                        <p class="text-gray-600">Real-time dashboards with advanced visualizations and alerts</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Simple, Transparent Pricing</h2>
+                <p class="text-xl text-gray-600">Choose the plan that fits your needs</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Free Plan -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2">Free</h3>
+                    <div class="text-3xl font-bold text-blue-600 mb-4">$0<span class="text-lg text-gray-500">/month</span></div>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>1,000 API calls/month</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>Daily data updates</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>Email support</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>30-day data retention</li>
+                    </ul>
+                    <a href="/register" class="w-full bg-gray-200 text-gray-800 py-2 px-4 rounded-lg text-center block hover:bg-gray-300 transition duration-300">Get Started</a>
+                </div>
+
+                <!-- Starter Plan -->
+                <div class="bg-white p-6 rounded-lg shadow-md border-2 border-blue-500 relative">
+                    <div class="absolute -top-3 left-1/2 transform -translate-x-1/2">
+                        <span class="bg-blue-500 text-white px-3 py-1 rounded-full text-sm">Most Popular</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Starter</h3>
+                    <div class="text-3xl font-bold text-blue-600 mb-4">$29<span class="text-lg text-gray-500">/month</span></div>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>10,000 API calls/month</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>Hourly data updates</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>Priority support</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>Custom alerts</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>90-day data retention</li>
+                    </ul>
+                    <a href="/register" class="w-full bg-blue-600 text-white py-2 px-4 rounded-lg text-center block hover:bg-blue-700 transition duration-300">Start Free Trial</a>
+                </div>
+
+                <!-- Professional Plan -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2">Professional</h3>
+                    <div class="text-3xl font-bold text-blue-600 mb-4">$99<span class="text-lg text-gray-500">/month</span></div>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>100,000 API calls/month</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>Real-time data</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>24/7 support</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>Custom integrations</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>White-label options</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>365-day data retention</li>
+                    </ul>
+                    <a href="/register" class="w-full bg-blue-600 text-white py-2 px-4 rounded-lg text-center block hover:bg-blue-700 transition duration-300">Start Free Trial</a>
+                </div>
+
+                <!-- Enterprise Plan -->
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2">Enterprise</h3>
+                    <div class="text-3xl font-bold text-blue-600 mb-4">$299<span class="text-lg text-gray-500">/month</span></div>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>Unlimited API calls</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>Dedicated support</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>Custom development</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>SLA guarantees</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>Unlimited retention</li>
+                    </ul>
+                    <a href="/contact" class="w-full bg-gray-800 text-white py-2 px-4 rounded-lg text-center block hover:bg-gray-900 transition duration-300">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 gradient-bg text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold mb-4">Ready to Get Started?</h2>
+            <p class="text-xl mb-8 text-blue-100">Join thousands of data teams using CryptoData Pro</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="/register" class="bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition duration-300">
+                    Start Free Trial
+                </a>
+                <a href="/contact" class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition duration-300">
+                    Schedule Demo
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">CryptoData Pro</h3>
+                    <p class="text-gray-400">Enterprise crypto data pipeline with real-time streaming and ML predictions.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Product</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#features" class="hover:text-white">Features</a></li>
+                        <li><a href="#pricing" class="hover:text-white">Pricing</a></li>
+                        <li><a href="/api" class="hover:text-white">API Docs</a></li>
+                        <li><a href="/integrations" class="hover:text-white">Integrations</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Support</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="/docs" class="hover:text-white">Documentation</a></li>
+                        <li><a href="/support" class="hover:text-white">Help Center</a></li>
+                        <li><a href="/contact" class="hover:text-white">Contact Us</a></li>
+                        <li><a href="/status" class="hover:text-white">System Status</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="/about" class="hover:text-white">About</a></li>
+                        <li><a href="/blog" class="hover:text-white">Blog</a></li>
+                        <li><a href="/careers" class="hover:text-white">Careers</a></li>
+                        <li><a href="/privacy" class="hover:text-white">Privacy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 CryptoData Pro. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Navbar background on scroll
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-white/95', 'backdrop-blur-sm');
+            } else {
+                nav.classList.remove('bg-white/95', 'backdrop-blur-sm');
+            }
+        });
+    </script>
+</body>
+</html>
